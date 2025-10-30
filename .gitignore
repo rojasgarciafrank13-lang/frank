@@ -4,3 +4,14 @@
 # Roblox Studio lock files
 /*.rbxlx.lock
 /*.rbxl.lock
+# Project place file
+/frank.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+Packages/
+ServerPackages/
+sourcemap.json
+wally.locks
+
